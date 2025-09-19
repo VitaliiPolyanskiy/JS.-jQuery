@@ -1,0 +1,4 @@
+http://www.w3schools.com/jquery/jquery_examples.asp
+http://www.wisdomweb.ru/
+https://jqueryui.com/sortable/#portlets
+
